@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Eliana Lim · Computer science & product</title>
+<meta name="description" content="Eliana Lim’s selected work, from court booking at Servd to a CPU emulator at UP Diliman.">
+<link rel="stylesheet" href="style.css">
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header><a class="name" href="#top" aria-label="Eliana Lim, top">el.</a><nav><a href="#work">Work</a><a href="#experience">Experience</a><a class="tab" href="quests.html">Side Quests</a></nav></header>
+<main id="main">
+<section class="cover">
+<div><h1>Eliana <em>Lim</em></h1>
+<p>BS Computer Science at UP Diliman<br><small>Expected graduation · 2027</small></p>
+<p class="intro">I work on product and frontend at Servd. I like turning questions about how people use software into problems I can solve in code.</p>
+<section class="glance" aria-labelledby="glance"><h2 id="glance">At a glance</h2>
+<ul><li><a href="#adi"><b>Analog Devices</b><span>Software engineering intern</span></a></li>
+<li><a href="#work"><b>Servd</b><span>Founding team · Product &amp; frontend</span></a></li>
+<li><a href="#recognition"><b>REPH AI Hackathon</b><span>2026 champion · Manila Academe</span></a></li></ul></section></div>
+<figure class="plate"><img src="media/plate.svg" alt="Illustration of a tennis court and a location pin on a street map."><span>Find a court</span>
+<figcaption>Servd &nbsp; / &nbsp; Court discovery in the Philippines</figcaption></figure>
+</section>
+<section id="work">
+<div class="feature"><div><h2>Servd</h2><small>Founding team · Product &amp; frontend</small>
+<h3>From a map to a booked court</h3>
+<p>Servd is an early-stage sports court booking startup in the Philippines. Our app is live on iOS and Android. It helps players find and book tennis, pickleball, basketball and badminton courts. Players can search an area, filter by sport, amenities or accessibility, and compare open slots and prices in pesos before reserving.</p>
+<p>Venue owners list courts and manage availability and bookings from their phones.</p>
+<p>I work mainly on product. I contribute frontend and some full-stack code to the app, using AI extensively during development. I’m also developing the Servd website.</p>
+<div class="servd-links"><a href="https://servd.ph/">Website</a><a href="https://apps.apple.com/ph/app/servd-court-booking/id6818141692">App Store</a><a href="https://play.google.com/store/apps/details?id=ph.servd.app">Google Play</a></div></div>
+<figure class="flow">
+<figcaption>Servd · Conceptual booking flow</figcaption>
+<div><section><h3>Player</h3><ol><li>Find a court</li><li>Choose a time</li><li>Reserve</li></ol></section>
+<section><h3>Venue owner</h3><ol><li>List a court</li><li>Set availability</li><li>Manage bookings</li></ol></section></div>
+</figure></div></section>
+<section class="kiosk">
+<div><h2>omSIM</h2><small>IoT · Team prototype</small></div>
+
+
+<div class="kiosk-copy"><p>How do you register a SIM online if you need that SIM to get online? Our team built an internet-connected vending machine prototype to handle registration at the kiosk.</p><h3>What if a scan arrives twice?</h3><p>Our team integrated a QR reader module for National ID scans. I wrote the ESP32 firmware that parsed identity data from MOSIP test QR codes and sent it to our FastAPI server.</p><p>I added session management, rate limits and timestamp checks to help guard against replayed requests. I also deployed the server and packaged the Android app.</p></div><figure><svg viewBox="0 0 360 165" role="img" aria-label="A QR scan travels from the ESP32 to FastAPI. Old timestamps are rejected.">
+<g stroke="currentColor" fill="none" stroke-width="2"><path d="M5 30V8H27 M65 8H87V30 M5 68V90H27 M65 90H87V68"/>
+<path d="M18 20h18v18H18zM55 20h18v18H55zM18 58h18v18H18zM47 53h13v10h13v14M50 68v9" stroke-width="6"/>
+<path d="M95 49h55l-8 -8m8 8-8 8M234 49h50l-8 -8m8 8-8 8"/><circle cx="192" cy="49" r="37"/><path d="M192 26v23l15 8M192 86v48h30"/></g>
+<path stroke="#ffde59" stroke-width="3" d="M1 48H90M227 128l12 12m0-12-12 12"/>
+<g fill="currentColor" font-size="14"><text x="12" y="113">ESP32</text><text x="292" y="54">FastAPI</text><text x="243" y="139" fill="#ffb096">Too old</text></g></svg><figcaption>One check in the QR scan flow</figcaption></figure>
+<figure class="team-print"><a href="media/team14.webp"><img width="614" height="1536" src="media/team14.webp" alt="Open Team 14’s omSIM poster showing the prototype workflow from SIM selection to dispensing"></a><figcaption>IoT Cup · Team 14<br><a href="media/team14.webp">Privacy-redacted team poster</a></figcaption></figure>
+<div class="screens">
+<h3>Inside the kiosk</h3>
+<p>Local frontend demo from my team project fork, using mock SIM options. The scanner and backend were disconnected.</p>
+<div><figure><a href="media/omsim-welcome.png"><img width="1040" height="540" src="media/omsim-welcome.png" alt="Open full-size omSIM welcome screen with the Get Started button"></a><figcaption>Welcome screen</figcaption></figure>
+<figure><a href="media/omsim-choice.png"><img width="1040" height="540" src="media/omsim-choice.png" alt="Open full-size SIM selection screen showing three generic SIM choices and a Back button"></a><figcaption>SIM selection</figcaption></figure></div></div>
+</section>
+<section class="pantry"><figure><div class="ticket"><img src="media/fresh.svg" alt="FreshCycle project logo"><h3>Pantry list</h3><p><b>Today</b>Spinach<br><b>Friday</b>Eggs<br><b>Next month</b>Rice</p><span>Use the spinach first!</span></div><figcaption>Example inventory · <a href="https://github.com/ElianaLim/FreshCycle">Team logo from FreshCycle</a></figcaption></figure>
+<div><h2>FreshCycle</h2><small>Mobile · Team hackathon</small><h3>What needs eating first?</h3><p>Our team of three built a pantry tracker and food marketplace. I integrated recipe suggestions that prioritize ingredients close to expiry.</p><p>Even a good suggestion depends on knowing what’s in the fridge. I added barcode scanning and text recognition to cut down on typing after a grocery run.</p><a href="https://github.com/ElianaLim/FreshCycle">FreshCycle on GitHub</a></div></section>
+<article class="machine" id="arch242"><div><h2>Arch242</h2><small>Computer architecture · Team project</small><p>I built the Python emulator and co-wrote Snake in Arch242 assembly with two teammates. Every turn on the LED matrix came down to branches, memory and registers.</p><a href="https://github.com/ElianaLim/Arch242">Arch242 on GitHub</a></div><figure><img src="media/snake.png" alt="The running emulator shows a green snake approaching pink food, with its score on the right."><figcaption>Snake running on my emulator · 20 × 10 LED matrix</figcaption></figure></article><section class="story"><h2>More work</h2><div>
+
+<details open><summary>Bomberman · Multiplayer</summary><p>I built a Haskell client and extended both clients to support five players. I made each press of the space bar place just one bomb, even if the player held it down.</p><a href="https://github.com/ElianaLim/Bomberman-Online">Bomberman on GitHub</a><figure class="game-pair">
+<div>
+<a href="media/bomberman-five.png"><img src="media/bomberman-five.png" width="604" height="632" alt="Open full-size view of five players, one at each corner and P5 in the center."></a>
+<a href="media/bomberman.jpg"><img src="media/bomberman.jpg" width="468" height="478" alt="Open full-size view of two players left on the board and an explosion beside the blue player."></a>
+</div>
+<figcaption>My CS 150 demo · Five players at the start, two left later in the round. Select either image to enlarge.</figcaption>
+</figure></details>
+<details class="battle" id="battle-city">
+<summary>Battle City</summary>
+<small>CS 12 · Computer Programming II course project</small>
+<p>A teammate and I built this tank game in Python with Pyxel. I worked on stage layouts, power-ups and collisions. A brick wall takes two hits. The first shot cracks it, and the next clears a path.</p>
+<a href="https://github.com/cassssy/Battle-City-Project">Team repository on GitHub</a>
+<figure class="stages">
+<header class="map-key"><strong>Stage progression</strong><svg aria-hidden="true" viewBox="0 0 58 16" width="58" height="16"><path fill="none" stroke="currentColor" stroke-width="3" d="M0 14h16V8h16V2h16"/><path fill="#ffde59" d="M44 0h12v8H44z"/></svg></header>
+<div>
+<a href="media/battle-city.png"><img src="media/battle-city.png" width="240" height="180" alt="Brick corridors and rectangular pools"><span>Level 1</span></a>
+<a href="media/battle-city-2.png"><img src="media/battle-city-2.png" width="240" height="180" alt="Diagonal mirrors and scattered patches of forest"><span>Level 2</span></a>
+<a href="media/battle-city-3.png"><img src="media/battle-city-3.png" width="240" height="180" alt="Water tiles spell CS 12 across the map"><span>Level 3 · CS 12 in water</span></a>
+</div>
+<figcaption>Select a level to enlarge it. I loaded Levels 2 and 3 directly using the game’s stage setup.</figcaption>
+</figure>
+<dialog id="stage-view" aria-labelledby="stage-name">
+<form method="dialog"><strong id="stage-name"></strong><button autofocus>Close</button></form>
+<img width="240" height="180" alt="">
+</dialog>
+<script>
+{
+  const viewer = document.getElementById('stage-view');
+  if (viewer.showModal) {
+    for (const link of document.querySelectorAll('.stages a')) {
+      link.setAttribute('aria-haspopup','dialog');
+      link.addEventListener('click', event => {
+        if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+        event.preventDefault();
+        const image = viewer.querySelector('img');
+        image.src = link.href;
+        image.alt = link.querySelector('img').alt;
+        viewer.querySelector('strong').textContent = link.textContent;
+        viewer.addEventListener('close', () => link.focus({preventScroll:true}), {once:true});
+        viewer.showModal();
+      });
+    }
+  }
+}
+</script>
+</details>
+<details id="efoi"><summary>Who Gets an Answer?</summary>
+<small>CS 132 · Introduction to Data Science</small>
+<p>Does a faster first reply mean a request is more likely to succeed? Our team compared first-response times and outcomes for 2025 Philippine eFOI requests across government agency groups.</p>
+<div class="study-links"><a href="https://hugvan.github.io/cs132-project/">Read the study</a><a href="https://github.com/hugvan/cs132-project">Team repository</a></div></details>
+<details><summary>UP Ikot · Traffic simulation</summary><p>How long should a jeepney wait at the terminal? I used boarding surveys to estimate passenger arrivals and boarding times for our simulation, then studied how waiting related to hourly driver profit.</p></details>
+<details><summary>Consumer IQ · Data pipeline</summary><p>On a four-person case competition team, I built a Python pipeline to clean marketplace reviews. I used fuzzy matching to infer brands and flagged mismatches before exporting the data for analysis.</p></details></div></section>
+<section class="story" id="experience"><h2>Experience</h2><div>
+<h3 id="adi">Software Engineering Intern</h3><small>Analog Devices · June–August 2026</small><p>I worked on desktop interfaces that showed engineers live hardware state. Working with firmware, hardware and QA teams taught me to ask where a problem starts before changing the interface.</p>
+<h3>Student Assistant</h3>
+<small>Department of Computer Science, UP Diliman · August 2025–present</small>
+<p>I developed automation tools to streamline academic workflows and support teaching operations.</p>
+</div></section>
+<section class="story service" id="leadership">
+<h2>Leadership &amp; Service</h2>
+<ul>
+<li id="up-capes"><strong>Automations Subcommittee Member</strong><small>UP CAPES · AY 2026–2027</small></li>
+<li><strong>Associate Director of Innovation</strong><small>UP CSI · Jan–May 2026</small>I led development of Linobot, a TypeScript Discord bot for UP CSI’s internal workflows and innovation projects.</li>
+<li><strong>Tackle Logistics Manager</strong><small>UP CURSOR · Aug–Dec 2025</small>I coordinated logistics on the day of our annual job fair and briefed and debriefed company representatives.</li>
+<li><strong>Executive Treasurer &amp; Finance Committee Head</strong><small>UP CURSOR · Jul 2024–Jul 2025</small>I automated fee collection and financial processing with Google Apps Script and managed budgets for events and income-generating initiatives.</li>
+<li><strong>HagKan Mentor</strong><small>UP CURSOR · 2024</small>I taught computer science concepts to children from public schools.</li>
+</ul>
+</section>
+<section class="story" id="about"><h2>About me</h2><div>
+<p>I wanted to explore cybersecurity beyond the required curriculum, so I took CS 174 — Offensive Security and Vulnerability Exploitation as an extra elective. Away from the keyboard, I’ve been trying a few <a href="quests.html">side quests</a>.</p></div></section>
+<section class="story recognition" id="recognition">
+<h2>Awards &amp; recognition</h2>
+<div>
+<ul>
+<li><strong>Champion · REPH AI Hackathon 2026</strong>
+<small>Manila Academe division · October 2026</small>
+Member of UP Diliman’s three-person team. <a href="https://www.linkedin.com/posts/relx-valuingwhatmatters-aisummit2026-ugcPost-7518496256252551168-LLxz/">Reed Elsevier Philippines announcement</a></li>
+<li><strong>3rd place · Build on Stellar Bootcamp Philippines</strong>
+<small>Rise In Philippines · 18 April 2026</small>
+<a href="https://github.com/ElianaLim/Agapay">Agapay on GitHub</a> · A Stellar and Soroban prototype that links typhoon aid to a beneficiary and tracks a one-time QR redemption at a merchant.</li>
+<li><strong>Champion &amp; Mayor’s Choice Award · <a href="https://www.ateneo.edu/news/2023/01/10/team-led-ira-concepcion-ashs-wins-climathon-pasigs-renewable-energy-challenge">Climathon Pasig</a></strong>
+<small>Renewable Energy Design Challenge · 2022</small>
+Our team’s proposal, <em>Utang Ngayon, Liwanag ng Bukas</em>, offered a way for low-income households to buy solar products through loans.</li>
+<li><strong>Open Grand Champion · <a href="https://www.ateneo.edu/news/2022/12/09/ateneo-white-open-grand-champ-world-schools-debating-league-asia">World Schools Debating League Asia Fall 2022</a></strong>
+<small>Member of Ateneo White’s five-person team</small></li>
+<li><strong>Overall Best Novice Speaker · <a href="https://www.ateneo.edu/news/2021/11/29/two-ashs-teams-are-champs-uk-based-warwick-schools-debate">Warwick Schools Debate</a></strong>
+<small>2021 · Gold Finalist with a teammate</small></li>
+</ul>
+<details><summary>Three math silvers · 2019</summary>
+<ul>
+<li>Silver Award — Thailand International Mathematical Olympiad (TIMO), 2019</li>
+<li>Silver Honor — <a href="https://aimo.world/history-2019">Asia International Mathematical Olympiad (AIMO) Final</a>, 2019</li>
+<li>Silver Honor — <a href="https://www.hkmo.com.hk/doc/contest/2019/2019AIMO/03/2019WMGO.html">World Mathematical Games Open</a>, 2019</li>
+</ul></details>
+</div></section>
+</main><footer><strong>Get in touch</strong><a href="card/">Contact card</a><a href="https://github.com/ElianaLim">GitHub</a><a href="https://www.linkedin.com/in/elianamarilim/">LinkedIn</a></footer>
+</body></html>
