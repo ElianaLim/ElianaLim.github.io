@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 510 350">
+<defs><pattern id="p" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M0 0H12V12H0ZM12 12H24V24H12Z" fill="#23254d"/></pattern>
+<g id="foot"><path d="M-21 8C-22 -12 -48 -70 -3 -67S26 -10 21 8Z M-21 17H21V33C21 61 -21 61 -21 33Z"/></g>
+<g id="rings" fill="none" stroke="#737695"><circle r="138"/><circle r="131"/><circle r="126"/><circle r="121"/><circle r="116"/><circle r="109"/><circle r="104"/><circle r="99"/><circle r="94"/><circle r="89"/><circle r="84"/><circle r="79"/><circle r="74"/><circle r="69"/></g></defs>
+<g transform="translate(348 176)"><circle r="149" fill="#191b38"/><use href="#rings"/><path d="M0 0L86 -121A149 149 0 0 1 145 -30L0 0L-52 140A149 149 0 0 1 -140 50Z" fill="#ffffff29"/><circle r="61" fill="#ebec74"/><circle r="8" fill="#14162f"/></g>
+<path fill="#ff744d" d="M14 18H327V331H14Z"/><path fill="url(#p)" d="M14 18H327V43H14ZM14 307H327V331H14Z"/>
+<path d="M27 285Q72 105 173 185T305 54" stroke="#23254d" stroke-width="4" stroke-dasharray="5 8" fill="none"/>
+<use href="#foot" fill="#fff6d7" transform="translate(81 198)rotate(-24)"/>
+<use href="#foot" fill="#23254d" transform="translate(160 123)rotate(22)"/>
+<use href="#foot" fill="#fff6d7" transform="translate(251 226)rotate(37)"/>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 540">
+<defs>
+<pattern id="dot" width="4" height="4" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".9" fill="#37184f"/></pattern>
+<radialGradient id="ball" cx=".3" cy=".25" r=".75"><stop stop-color="#fff0f5"/><stop offset=".65" stop-color="#ffabd3"/><stop offset="1" stop-color="#da4885"/></radialGradient>
+<clipPath id="clip"><circle cx="432" cy="104" r="72"/></clipPath>
+</defs>
+<g transform="matrix(.94 -.39 .69 .58 34 368)">
+<path fill="#fff7fb" stroke="#60368e" stroke-width="2" d="M0 0H380V250H0Z"/>
+<path d="M0 100H105L233 222H380M0 166H133L268 0M66 0V250M214 250V163H380M335 0V250M270 164V250" stroke="#d0b6fc" stroke-width="10" fill="none"/>
+<path d="M0 211H110L210 117H380" stroke="#633992" stroke-width="6" fill="none" stroke-dasharray="10 7"/>
+</g>
+<g transform="matrix(.94 -.39 .69 .58 34 187)" stroke="#fff8fc" stroke-width="3">
+<path fill="#9667cb" d="M0 0H380V250H0Z"/><path fill="#6b409c" d="M0 25H380V225H0Z"/><path fill="none" d="M92 25V225M288 25V225M92 125H288"/>
+<path fill="#361d49" d="M190 0V250L210 223V-27Z" stroke-width="2"/></g>
+<ellipse cx="348" cy="170" rx="65" ry="16" transform="rotate(-19 348 170)" fill="#29113e"/>
+<path fill="none" d="M95 119Q177 -7 253 135T400 86" stroke="#c02065" stroke-width="4" stroke-dasharray="8 6"/>
+<circle cx="432" cy="104" r="72" fill="url(#ball)"/>
+<g clip-path="url(#clip)"><path d="M357 100Q442 89 414 21M446 183Q418 114 516 81" stroke="#fff" stroke-width="6" fill="none"/><path d="M364 139Q470 183 493 48L520 199H372Z" fill="url(#dot)"/></g>
+<path fill="#db3576" stroke="#fff7fb" stroke-width="4" d="M346 394C325 366 296 342 296 312a50 50 0 0 1 100 0C396 342 367 366 346 394Z"/><circle fill="#fff7fb" cx="346" cy="312" r="19"/></svg>

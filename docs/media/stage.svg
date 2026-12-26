@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 310">
+<defs>
+<pattern id="dots" width="5" height="5" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#131d51"/></pattern>
+<g id="curtain">
+<path d="M0 0H181Q163 102 67 155Q93 175 110 285Q52 298 0 276Z" fill="#fa633f"/>
+<path d="M27 0Q26 104 59 150Q49 106 58 0M90 0Q90 88 63 147Q118 85 126 0M59 161Q13 230 25 284L46 288Q38 234 59 161M65 161Q64 236 78 288L98 286Q87 205 65 161" fill="#b42929"/>
+<path d="M14 0Q75 105 182 0H14ZM0 155L66 162L10 222Z" fill="url(#dots)"/>
+<path d="M0 141L71 151V166L0 158Z" fill="#fdd750"/></g>
+<path id="spark" d="M0 -18Q1 -2 12 0Q1 1 0 18Q-1 1 -12 0Q-1 -2 0 -18" fill="#fff7bc"/>
+</defs>
+<rect width="480" height="310" fill="#162350"/>
+<path d="M0 227H480V310H0Z" fill="#825080"/>
+<path d="M220 0L125 253H355L260 0Z" fill="#ffde8b" opacity=".42"/>
+<ellipse cx="240" cy="253" rx="115" ry="22" fill="#ffe98e"/>
+<path d="M120 240H365M115 261H370M115 285H370" stroke="#341b56" opacity=".5" stroke-width="2"/>
+<use href="#curtain"/><use href="#curtain" transform="translate(480)scale(-1 1)"/>
+<path d="M0 0V38Q60 101 142 34Q240 111 338 34Q420 101 480 38V0Z" fill="#bf292b"/>
+<path d="M0 35Q60 98 142 31Q240 108 338 31Q420 98 480 35" stroke="#ffd852" stroke-width="6" fill="none"/>
+<use href="#spark" x="180" y="103"/><use href="#spark" x="304" y="143"/><use href="#spark" x="140" y="179"/>
+<path d="M225 248L254 257M225 257L254 248" stroke="#a32f1a" stroke-width="5"/>
+</svg>

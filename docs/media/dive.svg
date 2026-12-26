@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 330">
+<defs>
+<pattern id="grain" width="4" height="4" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".8" fill="#102762"/></pattern>
+<path id="leaf" d="M0 0Q-18 -36 0 -92Q16 -55 0 0"/>
+<g id="weed"><use href="#leaf" transform="rotate(-36)"/><use href="#leaf" transform="scale(.85 1.4)"/><use href="#leaf" transform="rotate(33)"/></g>
+<path id="fish" d="M86 156Q170 52 305 138L396 80Q375 139 400 201L305 164Q189 268 86 156Z"/>
+<clipPath id="skin"><use href="#fish"/></clipPath>
+</defs>
+<path fill="#6de0d3" d="M0 0H480V330H0Z"/>
+<path fill="#377abf" d="M0 150Q60 86 131 219T320 200T480 34V330H0Z"/>
+<path fill="url(#grain)" d="M0 118Q90 113 170 252T365 146T480 87V330H0Z"/>
+<g fill="#102762"><use href="#weed" transform="translate(42 360)scale(1.5)"/><use href="#weed" transform="translate(380 340)"/><use href="#weed" transform="translate(474 353)scale(1.65)"/></g>
+<g fill="none" stroke="#fff9df" stroke-width="3"><circle cx="78" cy="120" r="6"/><circle cx="52" cy="90" r="13"/><circle cx="84" cy="47" r="22"/></g>
+<g transform="rotate(12 240 155)">
+<path d="M150 117Q188 75 219 43L290 127M204 197L253 245L270 172" fill="#f94b29" stroke="#102762" stroke-width="4"/>
+<use href="#fish" fill="#ffda55" stroke="#102762" stroke-width="4"/>
+<g clip-path="url(#skin)" fill="none" stroke="#102762" stroke-width="24"><path d="M166 80Q120 146 184 230M226 76Q170 150 246 231M283 80Q230 135 303 230M330 100L344 195"/><path fill="url(#grain)" stroke="none" d="M72 160Q230 185 406 124V250H72Z"/></g>
+<circle cx="123" cy="145" r="12" fill="#fff"/><circle cx="120" cy="145" r="7" fill="#102762"/>
+<path d="M179 160Q220 123 238 144Q219 183 179 160Z" fill="#ff5a30" stroke="#102762" stroke-width="3"/></g>
+<g fill="#ffb34f"><use href="#weed" transform="translate(111 362)scale(.75)"/><use href="#weed" transform="translate(337 358)scale(.68)"/></g></svg>
