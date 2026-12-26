@@ -43,20 +43,20 @@
 <figure class="team-print"><a href="media/team14.webp"><img width="614" height="1536" src="media/team14.webp" alt="Open Team 14’s omSIM poster showing the prototype workflow from SIM selection to dispensing"></a><figcaption>IoT Cup · Team 14<br><a href="media/team14.webp">Privacy-redacted team poster</a></figcaption></figure>
 <div class="screens">
 <h3>Inside the kiosk</h3>
-<p>Local frontend demo from my team project fork, using mock SIM options. The scanner and backend were disconnected.</p>
+<p>Local demo of our kiosk interface with sample SIM options. The scanner and backend were disconnected.</p>
 <div><figure><a href="media/omsim-welcome.png"><img width="1040" height="540" src="media/omsim-welcome.png" alt="Open full-size omSIM welcome screen with the Get Started button"></a><figcaption>Welcome screen</figcaption></figure>
 <figure><a href="media/omsim-choice.png"><img width="1040" height="540" src="media/omsim-choice.png" alt="Open full-size SIM selection screen showing three generic SIM choices and a Back button"></a><figcaption>SIM selection</figcaption></figure></div></div>
 </section>
-<section class="pantry"><figure><div class="ticket"><img src="media/fresh.svg" alt="FreshCycle project logo"><h3>Pantry list</h3><p><b>Today</b>Spinach<br><b>Friday</b>Eggs<br><b>Next month</b>Rice</p><span>Use the spinach first!</span></div><figcaption>Example inventory · <a href="https://github.com/ElianaLim/FreshCycle">Team logo from FreshCycle</a></figcaption></figure>
-<div><h2>FreshCycle</h2><small>Mobile · Team hackathon</small><h3>What needs eating first?</h3><p>Our team of three built a pantry tracker and food marketplace. I integrated recipe suggestions that prioritize ingredients close to expiry.</p><p>Even a good suggestion depends on knowing what’s in the fridge. I added barcode scanning and text recognition to cut down on typing after a grocery run.</p><a href="https://github.com/ElianaLim/FreshCycle">FreshCycle on GitHub</a></div></section>
-<article class="machine" id="arch242"><div><h2>Arch242</h2><small>Computer architecture · Team project · Built without AI</small><p>I built a graphical emulator in Python for the instruction set supplied in class and wrote Snake in Arch242 assembly with two teammates.</p><a href="https://github.com/ElianaLim/Arch242">Arch242 on GitHub</a></div><figure><img src="media/snake.png" alt="The running emulator shows a green snake approaching pink food, with its score on the right."><figcaption>Snake running on my emulator · 20 × 10 LED matrix</figcaption></figure></article><section class="story"><h2>More work</h2><div>
+<section class="pantry" id="freshcycle"><figure><div class="ticket"><img src="media/fresh.svg" alt="FreshCycle project logo"><h3>Pantry list</h3><p><b>Today</b>Spinach<br><b>Friday</b>Eggs<br><b>Next month</b>Rice</p><span>Use the spinach first!</span></div><figcaption>Example inventory · <a href="https://github.com/ElianaLim/FreshCycle">Team logo from FreshCycle</a></figcaption></figure>
+<div><h2>FreshCycle</h2><small>Mobile · Team hackathon</small><h3>Can’t use that spinach in time? A neighbor might.</h3><p>Our team of three built FreshCycle to reduce household food waste. Neighbors can sell surplus food at a discount to someone nearby who can use it before it expires.</p><p>I worked on the pantry screens and expiry reminders.</p><a href="https://github.com/ElianaLim/FreshCycle">FreshCycle on GitHub</a></div></section>
+<article class="machine" id="arch242"><div><h2>Arch242</h2><small>Computer architecture · Team project · Built without AI</small><p>I built a graphical emulator in Python to run programs written for the existing Arch242 instruction set. Two teammates and I wrote Snake in Arch242 assembly and ran it on the emulator.</p><a href="https://github.com/ElianaLim/Arch242">Arch242 on GitHub</a></div><figure><img src="media/snake.png" alt="The running emulator shows a green snake approaching pink food, with its score on the right."><figcaption>Snake running on my emulator · 20 × 10 LED matrix</figcaption></figure></article><section class="story"><h2>More work</h2><div>
 
-<details open id="multiplayer"><summary>Bomberman · Multiplayer</summary><p>I built a Haskell client and extended both clients to support five players. I made each press of the space bar place just one bomb, even if the player held it down.</p><p style="font-size:1rem;color:#63486f">I discarded the AI-generated boilerplate and wrote my client from scratch. Once I knew Miso better, I used AI to help add sound effects and pin the framework version after I spotted a breaking change.</p><a href="https://github.com/ElianaLim/Bomberman-Online">Bomberman on GitHub</a><figure class="game-pair">
+<details open id="multiplayer"><summary>Bomberman · Multiplayer</summary><small>CS 150: Programming Languages · Team project</small><p>Our team built a version where Dart and Haskell clients could play together on either a Dart or a Haskell server. Clients sent commands as JSON over WebSockets, and the server broadcast the updated game state to all players.</p><p>I built the browser client with Miso, a Haskell web framework. I mapped keyboard input to those shared commands, decoded server updates to redraw the board and extended both clients to support five players.</p><p style="font-size:1rem;color:#63486f">I started over when the AI-generated scaffold proved unreliable. I later used AI selectively for sound integration and a framework compatibility fix.</p><a href="https://github.com/ElianaLim/Bomberman-Online">Bomberman on GitHub</a><figure class="game-pair">
 <div>
 <a href="media/bomberman-five.png"><img src="media/bomberman-five.png" width="604" height="632" alt="Open full-size view of five players, one at each corner and P5 in the center."></a>
 <a href="media/bomberman.jpg"><img src="media/bomberman.jpg" width="468" height="478" alt="Open full-size view of two players left on the board and an explosion beside the blue player."></a>
 </div>
-<figcaption>My CS 150 demo · Five players at the start, two left later in the round. Select either image to enlarge.</figcaption>
+<figcaption>My multiplayer demo shows five players at the start and two still in the game later in the round. Select either image to enlarge.</figcaption>
 </figure></details>
 <details class="battle" id="battle-city">
 <summary>Battle City</summary>
@@ -68,7 +68,7 @@
 <div>
 <a href="media/battle-city.png"><img src="media/battle-city.png" width="240" height="180" alt="Brick corridors and rectangular pools"><span>Level 1</span></a>
 <a href="media/battle-city-2.png"><img src="media/battle-city-2.png" width="240" height="180" alt="Diagonal mirrors and scattered patches of forest"><span>Level 2</span></a>
-<a href="media/battle-city-3.png"><img src="media/battle-city-3.png" width="240" height="180" alt="Water tiles spell CS 12 across the map"><span>Level 3 · CS 12 in water</span></a>
+<a href="media/battle-city-3.png"><img src="media/battle-city-3.png" width="240" height="180" alt="Water tiles spell CS 12 across the map"><span>Level 3 · Water tiles</span></a>
 </div>
 <figcaption>Select a level to enlarge it. I loaded Levels 2 and 3 directly using the game’s stage setup.</figcaption>
 </figure>
@@ -97,11 +97,11 @@
 }
 </script>
 </details>
-<details id="efoi"><summary>Who Gets an Answer?</summary>
-<small>CS 132 · Introduction to Data Science</small>
-<p>Does a faster first reply mean a request is more likely to succeed? Our team compared first-response times and outcomes for 2025 Philippine eFOI requests across government agency groups.</p>
+<details id="efoi"><summary>How Long Does the Philippine Government Take to Respond?</summary>
+<small>Data science · Team course project</small>
+<p>Does a faster first reply mean a request is more likely to succeed? We compared how quickly different groups of Philippine government agencies responded to online freedom of information requests in 2025 and how those requests turned out.</p>
 <div class="study-links"><a href="https://hugvan.github.io/cs132-project/">Read the study</a><a href="https://github.com/hugvan/cs132-project">Team repository</a></div></details>
-<details><summary>UP Ikot · Traffic simulation</summary><p>How long should a jeepney wait at the terminal? I used boarding surveys to estimate passenger arrivals and boarding times for our simulation, then studied how waiting related to hourly driver profit.</p></details>
+<details><summary>UP Ikot · Traffic simulation</summary><p>How long should a jeepney on UP Diliman’s Ikot campus route wait for passengers at the terminal? I used boarding surveys to estimate passenger arrivals and boarding times for our simulation, then studied how waiting related to hourly driver profit.</p></details>
 <details><summary>Consumer IQ · Data pipeline</summary><p>On a four-person case competition team, I built a Python pipeline to clean marketplace reviews. I used fuzzy matching to infer brands and flagged mismatches before exporting the data for analysis.</p></details>
 <aside id="cs174" style="margin-top:1.25rem;color:#63486f;font-size:.95rem;text-wrap:pretty"><strong>Selected electives</strong><br>CS&nbsp;174 · Offensive Security and Vulnerability Exploitation<br>CS&nbsp;173 · Digital Transformation and Identity</aside>
 <aside id="languages" aria-labelledby="language-title">
